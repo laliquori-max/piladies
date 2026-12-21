@@ -690,3 +690,36 @@ section h2 {
     display: table;
     clear: both;
 }
+/* Pilates Glossary */
+
+#glossary {
+    background-color: #FCE8EF;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#glossary h2 {
+    color: #C72F70;
+    margin-bottom: 25px;
+}
+
+#glossary dl {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+#glossary dt {
+    color: #C72F70;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#glossary dd {
+    color: #49343D;
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.7;
+    margin: 5px 0 0 0;
+}
