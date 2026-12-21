@@ -1,0 +1,692 @@
+/* Global Styles */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #FFF9F8;
+    color: #49343D;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+h2 {
+    color: #C72F70;
+    font-size: 32px;
+    text-align: center;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Website Header */
+
+header {
+    background-color: #C72F70;
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+    border-bottom: 4px solid #D4AF70;
+}
+
+header h1 {
+    font-size: 55px;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-top: 10px;
+    text-transform: uppercase;
+}
+
+/* Navigtion Bar */
+
+nav {
+    background-color: white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    display: block;
+    padding: 18px 22px;
+    color: #C72F70;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #FCE8EF;
+    color: #A51F59;
+}
+
+
+#calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+
+.date {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.date.passed {
+    opacity: 0.5;
+}
+
+.weekday {
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    color: #C72F70;
+}
+
+/* Main Content Sections */
+
+main > section {
+    padding: 65px 8%;
+}
+
+main > section > p {
+    max-width: 700px;
+    margin: 15px auto 30px;
+    text-align: center;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+section h2 {
+    margin-bottom: 25px;
+}
+
+
+
+/* Studio Hours */
+
+#hours {
+    background-color: #FCE8EF;
+    text-align: center;
+}
+
+#hours table {
+    width: 100%;
+    max-width: 650px;
+    margin: 30px auto;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(120, 50, 80, 0.12);
+}
+
+#hours th {
+    background-color: #C72F70;
+    color: white;
+    padding: 18px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+#hours td {
+    padding: 16px;
+    font-size: 14px;
+    border-bottom: 1px solid #F5DCE5;
+}
+
+#hours tbody tr:nth-child(even) {
+    background-color: #FFF3F7;
+}
+
+#hours tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Social Media Logos */
+
+.social-links {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.social-links img {
+    width: 32px;
+    height: 32px;
+    margin: 10px;
+    transition: transform 0.3s;
+}
+
+.social-links img:hover {
+    transform: scale(1.2);
+}
+/* Studio Hero Section */
+
+#studio {
+    padding: 50px 7%;
+    background-color: #FFF9F8;
+}
+
+.studio-hero {
+    position: relative;
+    max-width: 1200px;
+    height: 480px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.studio-hero img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.studio-hero figcaption {
+    position: absolute;
+    bottom: 12px;
+    right: 15px;
+    color: white;
+    font-size: 11px;
+    opacity: 0.8;
+}
+
+.studio-heading {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 45px 25px;
+    text-align: center;
+    background: linear-gradient(transparent, rgba(40, 20, 30, 0.75));
+    color: white;
+}
+
+.studio-heading p {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.studio-heading h2 {
+    color: white;
+    font-size: 42px;
+    margin: 10px 0;
+}
+
+.studio-text {
+    max-width: 800px;
+    margin: 35px auto;
+    text-align: center;
+    line-height: 2;
+    font-size: 15px;
+}
+
+.studio-note {
+    max-width: 650px;
+    margin: 35px auto 0;
+    padding: 25px;
+    text-align: center;
+    background-color: #FCE8EF;
+    border-left: 4px solid #D4AF70;
+    border-radius: 10px;
+}
+
+.studio-note h3 {
+    color: #C72F70;
+    margin-top: 0;
+}
+
+/* Wellness Services */
+
+#wellness {
+    background-color: #FCE8EF;
+    text-align: center;
+}
+
+.wellness-intro {
+    max-width: 650px;
+    margin: 0 auto 35px;
+    line-height: 1.8;
+}
+
+.wellness-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.wellness-card {
+    flex: 1;
+    background-color: #FFF9F8;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(120, 50, 80, 0.12);
+}
+
+.wellness-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.wellness-card h3 {
+    color: #C72F70;
+    font-size: 22px;
+}
+
+.wellness-card p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.wellness-reminder {
+    max-width: 700px;
+    margin: 35px auto 0;
+    font-weight: 600;
+    line-height: 1.8;
+}
+
+/* Calendar Introduction */
+
+#calendar-intro {
+    background-color: #FCE8EF;
+    text-align: center;
+    padding: 75px 8%;
+}
+
+.intro-label {
+    color: #C72F70;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+#calendar-intro h2 {
+    font-size: 45px;
+    margin: 10px 0;
+}
+
+#calendar-intro h3 {
+    color: #49343D;
+    font-size: 19px;
+    font-weight: 500;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+#calendar-intro p:not(.intro-label) {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.calendar-button {
+    display: inline-block;
+    background-color: #C72F70;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.calendar-button:hover {
+    background-color: #A51F59;
+}
+
+/* Calendar Events */
+
+.event {
+    display: block;
+    margin-top: 8px;
+    padding: 5px;
+    background-color: #FCE8EF;
+    color: #C72F70;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 600;
+}
+.map-container {
+    max-width: 1000px;
+    margin: 30px auto;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(120, 50, 80, 0.12);
+}
+
+/* Membership Page */
+
+/* Introduction */
+
+#membership-intro {
+    text-align: center;
+    background-color: #FCE8EF;
+}
+
+#membership-intro h2 {
+    font-size: 42px;
+}
+
+#membership-intro p {
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.9;
+}
+
+/* Membership Image */
+
+#membership-image {
+    max-width: 1100px;
+    height: 380px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+#membership-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(120, 50, 80, 0.15);
+}
+
+/* Introductory Offer */
+
+#first-move {
+    background-color: #FCE8EF;
+    text-align: center;
+}
+
+#first-move h3 {
+    color: #49343D;
+    font-size: 24px;
+}
+
+#first-move p {
+    max-width: 700px;
+    line-height: 1.9;
+}
+
+/* Membership Cards */
+
+#membership-options {
+    text-align: center;
+}
+
+.membership-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto 0;
+}
+
+.membership-card {
+    flex: 1;
+    padding: 35px 25px;
+    background-color: white;
+    border: 1px solid #F1D5DF;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(120, 50, 80, 0.10);
+    transition: transform 0.3s;
+}
+
+.membership-card:hover {
+    transform: translateY(-6px);
+}
+
+.membership-card h3 {
+    color: #C72F70;
+    font-size: 25px;
+}
+
+.membership-classes {
+    color: #A51F59;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.membership-card p {
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* Featured Membership */
+
+.membership-card:nth-child(2) {
+    background-color: #FCE8EF;
+    border: 2px solid #D4AF70;
+    box-shadow: 0 8px 22px rgba(120, 50, 80, 0.16);
+}
+
+/* Membership Comparison Table */
+
+/* Membership Comparison Table */
+
+#membership-table {
+    background-color: #FCE8EF;
+    text-align: center;
+    overflow-x: auto;
+}
+
+#membership-table table {
+    width: 100%;
+    max-width: 1100px;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 6px 18px rgba(120, 50, 80, 0.10);
+}
+
+#membership-table th {
+    background-color: #C72F70;
+    color: white;
+    padding: 16px 12px;
+    font-size: 13px;
+}
+
+#membership-table td {
+    padding: 16px 12px;
+    border-bottom: 1px solid #F1D5DF;
+    font-size: 13px;
+}
+
+#membership-table tr:nth-child(even) {
+    background-color: #FFF9F8;
+}
+
+#membership-table td:first-child {
+    font-weight: bold;
+    color: #C72F70;
+}
+
+/* Registration Form */
+
+#registration {
+    text-align: center;
+}
+
+#membership-form {
+    max-width: 750px;
+    margin: 35px auto 0;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #F1D5DF;
+    border-radius: 16px;
+    box-shadow: 0 8px 22px rgba(120, 50, 80, 0.10);
+    text-align: left;
+}
+
+#membership-form fieldset {
+    border: 1px solid #E9A6BB;
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 25px;
+}
+
+#membership-form legend {
+    color: #C72F70;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    padding: 0 10px;
+}
+
+#membership-form label {
+    display: block;
+    margin: 15px 0 7px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#membership-form input:not([type="checkbox"]),
+#membership-form select,
+#membership-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #E9C5D2;
+    border-radius: 7px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+}
+
+#membership-form input:focus,
+#membership-form select:focus,
+#membership-form textarea:focus {
+    outline: 2px solid #D4AF70;
+}
+
+#membership-form button {
+    display: block;
+    margin: 25px auto 0;
+    padding: 14px 30px;
+    background-color: #C72F70;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#membership-form button:hover {
+    background-color: #A51F59;
+}
+
+@media screen and (max-width: 600px) {
+
+    /* Stack membership cards vertically */
+    .membership-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .membership-card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    /* Make calendar fit smaller screens */
+    #calendar {
+        gap: 3px;
+    }
+
+    .date {
+        padding: 6px 2px;
+        font-size: 12px;
+        min-width: 0;
+        overflow-wrap: break-word;
+    }
+
+    .weekday {
+        padding: 5px 1px;
+        font-size: 11px;
+    }
+
+    .event {
+        font-size: 8px;
+        padding: 3px 1px;
+        overflow-wrap: break-word;
+    }
+
+}
+/* Studio hours on mobile */
+
+#hours th,
+#hours td {
+    padding: 10px 5px;
+    font-size: 11px;
+}
+
+.studio-hero figcaption {
+    padding: 8px 15px;
+    text-align: right;
+    font-size: 11px;
+    color: #49343D;
+    opacity: 0.65;
+}
+/* bullet points for piladies highlights */
+.piladies-highlights {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+.piladies-highlights li::before {
+    content: "✧";
+    color: #D4AF70;
+    font-size: 18px;
+    margin-right: 10px;
+}
+/* Instructor Image Float */
+
+.instructor-card img {
+    float: left;
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    margin: 0 25px 15px 0;
+    border-radius: 12px;
+}
+
+/* Clear Float */
+
+.instructor-card::after {
+    content: "";
+    display: table;
+    clear: both;
+}

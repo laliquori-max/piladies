@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Piladies</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="favicon.ico">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1>Piladies</h1>
+        <p>Made for Her, Made for Strength.</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="membership.html" class="active">Join Us!</a></li>
+            <li><a href="creativity.html">Studio|Calendar</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Membership Page Introduction -->
+        <section id="membership-intro">
+
+            <h2>Find Your Place at Piladies</h2>
+
+            <p>
+                Your Pilates journey starts here. Discover a
+                membership that fits your lifestyle and make
+                a little more room for yourself.
+            </p>
+
+        </section>
+
+        <!-- Membership Page Image -->
+        <div id="membership-image">
+
+            <img src="images/instructor.jpeg" alt="Woman practicing Pilates on a reformer machine">
+
+        </div>
+
+        <!-- First Move Introductory Offer -->
+        <section id="first-move">
+
+            <h2>The First Move</h2>
+
+            <h3>Your First Class for Just $15!</h3>
+
+            <p>
+                New to Piladies? We'd love to welcome you.
+                Experience your first group reformer Pilates
+                class, meet our instructors, and discover
+                what makes our studio special.
+            </p>
+
+            <p>
+                This introductory offer is available to
+                first-time clients only. Advance reservation
+                is required.
+            </p>
+
+        </section>
+
+        <!-- Piladies membership options -->
+        <section id="membership-options">
+
+            <h2>Choose Your Membership</h2>
+
+            <p class="membership-intro">
+                Find the membership that fits your routine
+                and makes you excited to show up for yourself.
+            </p>
+
+            <div class="membership-container">
+
+                <!-- Essential membership -->
+                <article class="membership-card">
+
+                    <h3>The Essential</h3>
+
+                    <p class="membership-classes">4 Classes Per Month</p>
+
+                    <p>
+                        A lovely introduction to reformer Pilates
+                        for those looking to build a consistent routine.
+                    </p>
+
+                </article>
+
+                <!-- Signature membership -->
+                <article class="membership-card">
+
+                    <h3>The Signature</h3>
+
+                    <p class="membership-classes">8 Classes Per Month</p>
+
+                    <p>
+                        For the girl who's ready to make Pilates
+                        a regular part of her lifestyle.
+                    </p>
+
+                </article>
+
+                <!-- Private membership -->
+                <article class="membership-card">
+
+                    <h3>The VIP Experience</h3>
+
+                    <p class="membership-classes">Private Sessions</p>
+
+                    <p>
+                        Enjoy personalized one-on-one instruction
+                        with a dedicated Pilates instructor.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Membership Plan comparison table -->
+        <section id="membership-table">
+
+    <h2>Membership at a Glance</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th scope="col">Membership</th>
+                <th scope="col">Sessions</th>
+                <th scope="col">Session Type</th>
+                <th scope="col">Price</th>
+                <th scope="col">What's Included</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>The Essential</td>
+                <td>4 per month</td>
+                <td>Group Reformer</td>
+                <td>$120/month</td>
+                <td>Small group classes</td>
+            </tr>
+
+            <tr>
+                <td>The Signature</td>
+                <td>8 per month</td>
+                <td>Group Reformer</td>
+                <td>$220/month</td>
+                <td>Small group classes</td>
+            </tr>
+
+            <tr>
+                <td>The Private Collection</td>
+                <td>Per session</td>
+                <td>One-on-One</td>
+                <td>$85/session</td>
+                <td>Private instructor sessions</td>
+            </tr>
+        </tbody>
+    </table>
+
+</section>
+
+        <!-- Membership Registration Form -->
+        <section id="registration">
+
+            <h2>Ready to Make Your Move?</h2>
+
+            <p>Complete the form below to get started at Piladies.</p>
+
+            <form id="membership-form" onsubmit="submitMembership(event)">
+
+                <fieldset>
+
+                    <legend>Personal Information</legend>
+
+                    <label for="first-name">First Name:</label>
+                    <input type="text" id="first-name" name="first-name" required>
+
+                    <label for="last-name">Last Name:</label>
+                    <input type="text" id="last-name" name="last-name" required>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" required>
+
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" min="18" required>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Your Membership</legend>
+
+                    <label for="membership">Choose a Membership:</label>
+
+                    <select id="membership" name="membership" required>
+                        <option value="">Select a membership</option>
+                        <option value="essential">The Essential</option>
+                        <option value="signature">The Signature</option>
+                        <option value="private">The Private Collection</option>
+                        <option value="first-move">The First Move ($15 Introductory Class)</option>
+                    </select>
+
+                    <label for="goals">What are your fitness goals?</label>
+                    <textarea id="goals" name="goals" rows="4"
+                        placeholder="Tell us a little about your goals..."></textarea>
+
+                    <label for="start-date">Preferred Start Date:</label>
+                    <input type="date" id="start-date" name="start-date">
+
+                    <label for="class-time">Preferred Class Time:</label>
+                    <select id="class-time" name="class-time">
+                        <option value="">Select a time</option>
+                        <option value="morning">Morning</option>
+                        <option value="afternoon">Afternoon</option>
+                        <option value="evening">Evening</option>
+                    </select>
+
+                </fieldset>
+
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the studio terms and conditions.</label>
+
+                <button type="submit">Submit Registration</button>
+
+            </form>
+
+        </section>
+
+
+
+    </main>
+
+
+
+    <!-- Website Footer -->
+    <footer>
+
+        <h2>Piladies</h2>
+        <p>Made for Her, Made for Strength.</p>
+
+        <!-- Image Credits -->
+        <div class="image-credits">
+            <h3>Image Credits</h3>
+            <p>Images used on this website are for educational purposes.</p>
+        </div>
+
+        <p>&copy; 2026 Piladies. All rights reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>
